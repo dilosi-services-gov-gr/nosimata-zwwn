@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1017">
+<meta name="description" content="Νοσήματα των Παραγωγικών Ζώων — Τμήμα Ζωικής Παραγωγής, Τ.Ε.Ι. Ηπείρου. Ολοκληρωμένη ψηφιακή έκδοση του εκπαιδευτικού CD-ROM.">
+<title>Νοσήματα των Παραγωγικών Ζώων</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/images/Logo.png">
+</head>
+<body>
+<div id="viewport">
+  <main id="stage" aria-label="Περιεχόμενο εφαρμογής">
+    <div id="page"></div>
+  </main>
+</div>
+
+<div id="toolbar" role="toolbar" aria-label="Στοιχεία ελέγχου">
+  <span class="bar-title" id="barTitle">Νοσήματα των Παραγωγικών Ζώων</span>
+  <button type="button" id="btnBack" title="Πίσω (Αριστερό βέλος)" aria-label="Πίσω">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 8 12l7.5 7.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" id="btnHome" title="Αρχική (Home)" aria-label="Αρχική">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10.2V20h12v-9.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" id="btnSound" title="Ήχος (M)" aria-label="Ήχος" aria-pressed="true">
+    <svg class="ic-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.7v12.6L7.2 14.5H4z" fill="currentColor"/><path d="M15.2 9a4.3 4.3 0 0 1 0 6M17.8 6.6a7.8 7.8 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    <svg class="ic-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.7v12.6L7.2 14.5H4z" fill="currentColor"/><path d="m15.5 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+  </button>
+  <button type="button" id="btnFull" title="Πλήρης οθόνη (F)" aria-label="Πλήρης οθόνη">
+    <svg class="ic-expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="ic-collapse" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<div id="exitOverlay" class="overlay" hidden>
+  <div class="exit-card">
+    <div class="exit-mark">Σ</div>
+    <h1>Ευχαριστούμε</h1>
+    <p>Η εφαρμογή ολοκληρώθηκε.<br>Νοσήματα των Παραγωγικών Ζώων — Τ.Ε.Ι. Ηπείρου, 2005.</p>
+    <button type="button" id="exitBack">Επιστροφή στην αρχική</button>
+  </div>
+</div>
+
+<noscript><div class="noscript">Η εφαρμογή χρειάζεται JavaScript για να λειτουργήσει.</div></noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
